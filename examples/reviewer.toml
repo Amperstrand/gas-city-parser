@@ -1,0 +1,12 @@
+version = 1
+name = "reviewer"
+scope = "rig"
+provider = "claude"
+description = "Performs bounded code review passes for a rig."
+tools = ["read", "grep", "glob"]
+context = ["CLAUDE.md", "CONTRIBUTING.md"]
+constraints = ["no-write-to-main", "review-only"]
+
+[env]
+GT_ROLE = "reviewer"
+GT_SCOPE = "rig"

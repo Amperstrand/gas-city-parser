@@ -1,0 +1,12 @@
+version = 1
+name = "operator"
+scope = "town"
+provider = "claude"
+description = "Town-level operator that manages infrastructure and coordinates rigs."
+tools = ["read", "edit", "bash", "grep", "glob"]
+context = ["CLAUDE.md", "AGENTS.md"]
+constraints = ["town-only", "no-crew-work"]
+
+[env]
+GT_ROLE = "operator"
+GT_SCOPE = "town"

@@ -1,0 +1,5 @@
+/bin/
+gas-city-parser
+*.exe
+*.test
+*.out
